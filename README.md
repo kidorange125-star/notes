@@ -19,8 +19,7 @@
 ![notes showing a list of notes on the left and the open note on the right](docs/screenshot.png)
 
 > **Looking for a text editor?** Try **[text](https://gitlab.com/kidorange125/text)**: the same tiny
-> approach with a blue pen icon. It opens any text file and saves it back in the same encoding and
-> line endings.
+> approach for any text file. It saves files back in the same encoding and line endings.
 
 ## Features
 
