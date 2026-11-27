@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitlab.com/kidorange125/notes/-/releases"><b>Download for Windows</b></a>
+  <a href="https://github.com/kidorange125-star/notes/releases"><b>Download for Windows</b></a>
   &nbsp;·&nbsp; <a href="#features">Features</a>
   &nbsp;·&nbsp; <a href="#keyboard-shortcuts">Shortcuts</a>
   &nbsp;·&nbsp; <a href="#build-from-source">Build</a>
@@ -18,7 +18,7 @@
 
 ![notes showing a list of notes on the left and the open note on the right](docs/screenshot.png)
 
-> **Looking for a text editor?** Try **[text](https://gitlab.com/kidorange125/text)**: the same tiny
+> **Looking for a text editor?** Try **[text](https://github.com/kidorange125-star/text)**: the same tiny
 > approach for any text file. It saves files back in the same encoding and line endings.
 
 ## Features
@@ -47,7 +47,7 @@
 
 ## Install
 
-Download `notes.exe` from [Releases](https://gitlab.com/kidorange125/notes/-/releases) and run it. It's a
+Download `notes.exe` from [Releases](https://github.com/kidorange125-star/notes/releases) and run it. It's a
 single file with nothing to install. The exe isn't code-signed, so Windows SmartScreen may ask first:
 choose **More info → Run anyway**.
 
