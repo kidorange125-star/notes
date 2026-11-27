@@ -64,7 +64,8 @@ def main():
         for y in (18, 118):
             sheet.alpha_composite(f, (x, y))
         x += f.width + 14
-    sheet.save(root / "res" / "icon-preview.png")
+    (root / "build").mkdir(exist_ok=True)
+    sheet.save(root / "build" / "icon-preview.png")   # for eyeballing small sizes, not committed
 
 if __name__ == "__main__":
     main()
